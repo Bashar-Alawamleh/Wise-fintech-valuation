@@ -1,13 +1,59 @@
 <div align="center">
 
-# 💸 Wise plc — FinTech Valuation, Financial Analysis & Strategy
+<!-- Wise-style Bright Green Banner with subtle SVG animation -->
+<svg width="100%" height="150" viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wise plc FinTech Valuation Banner">
+  <defs>
+    <linearGradient id="wiseBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9FE870"/>
+      <stop offset="55%" stop-color="#80E142"/>
+      <stop offset="100%" stop-color="#5EC822"/>
+    </linearGradient>
+    <linearGradient id="shineSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="900" height="150" rx="16"/>
+    </clipPath>
+  </defs>
 
-**DCF & Comparable Multiples Valuation, Ratio Analysis, Multi-Year Projections, Business Plan & 15-Slide Pitch Deck**
+  <g clip-path="url(#bannerClip)">
+    <rect width="900" height="150" fill="url(#wiseBg)"/>
 
-[![Valuation](https://img.shields.io/badge/Blended%20Equity%20Value-%E2%82%AC6%2C290.49M-0F766E?style=for-the-badge)](#)
-[![DCF Model](https://img.shields.io/badge/DCF%20WACC-10.79%25%20%7C%20g%202.50%25-1D4ED8?style=for-the-badge)](#)
-[![Forecast](https://img.shields.io/badge/Forecast-2025--2028%20Schedules-7C3AED?style=for-the-badge)](#)
-[![Deliverables](https://img.shields.io/badge/Package-DCF%20%7C%20Ratios%20%7C%20Plan%20%7C%20Deck-D97706?style=for-the-badge)](#)
+    <!-- Subtle animated orbs -->
+    <circle cx="110" cy="30" r="85" fill="#163300" fill-opacity="0.06">
+      <animate attributeName="cx" values="110;145;110" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="810" cy="125" r="105" fill="#FFFFFF" fill-opacity="0.22">
+      <animate attributeName="cy" values="125;95;125" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated diagonal shine sweep -->
+    <rect x="-260" y="-40" width="180" height="240" transform="rotate(20 450 75)" fill="url(#shineSweep)">
+      <animate attributeName="x" from="-260" to="1050" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Title & Subtitle in Wise Deep Forest Ink -->
+    <text x="450" y="64" text-anchor="middle" fill="#163300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">
+      WISE PLC — FINTECH VALUATION &amp; STRATEGY
+    </text>
+    <text x="450" y="98" text-anchor="middle" fill="#1E4600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+      DCF &amp; Multiples Valuation · Financial Ratios · 2025–2028 Forecast · Business Plan · 15-Slide Deck
+    </text>
+    <rect x="330" y="112" width="240" height="24" rx="12" fill="#163300"/>
+    <text x="450" y="128" text-anchor="middle" fill="#9FE870" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">
+      BLENDED EQUITY VALUE: €6,290.49M
+    </text>
+  </g>
+</svg>
+
+<br>
+
+[![Valuation](https://img.shields.io/badge/Blended%20Equity-%E2%82%AC6%2C290.49M-9FE870?style=for-the-badge&labelColor=163300&logoColor=9FE870)](#)
+[![DCF WACC](https://img.shields.io/badge/WACC%2010.79%25%20%7C%20g%202.50%25-80E142?style=for-the-badge&labelColor=163300)](#)
+[![Forecast](https://img.shields.io/badge/Forecast-2025--2028-5EC822?style=for-the-badge&labelColor=163300)](#)
+[![Deliverables](https://img.shields.io/badge/Package-DCF%20%7C%20Ratios%20%7C%20Plan%20%7C%20Deck-D8FFBD?style=for-the-badge&labelColor=163300)](#)
 
 </div>
 
@@ -15,9 +61,9 @@
 
 <table>
   <tr>
-    <td bgcolor="#ECFDF5" style="padding: 12px; border-radius: 6px;">
-      <font color="#065F46"><b>📌 PROJECT OVERVIEW</b></font><br>
-      <font color="#0F172A">End-to-end corporate finance and strategy package examining <b>Wise plc</b> (<code>Bashar-Alawamleh/Wise-fintech-valuation</code>), combining a 4-year Discounted Cash Flow (DCF) model, 2025 peer multiples benchmarking, FY2024–FY2025 financial ratio analysis, 2025–2028 projections, a full business plan with operational worksheets, and a 15-slide investor pitch deck.</font>
+    <td bgcolor="#9FE870" style="padding: 14px; border-radius: 10px; border: 2px solid #163300;">
+      <font color="#163300"><b>⚡ PROJECT OVERVIEW</b></font><br>
+      <font color="#163300">End-to-end corporate finance and strategy package examining <b>Wise plc</b> (<code>Bashar-Alawamleh/Wise-fintech-valuation</code>), combining a 4-year Discounted Cash Flow (DCF) model, 2025 peer multiples benchmarking, FY2024–FY2025 financial ratio analysis, 2025–2028 projections, a full business plan with operational worksheets, and a 15-slide investor pitch deck.</font>
     </td>
   </tr>
 </table>
@@ -74,15 +120,15 @@
 
 <table>
   <tr>
-    <td bgcolor="#EFF6FF" style="padding: 12px; border-radius: 6px;">
-      <font color="#1E40AF"><b>👥 TEAM & ROLES</b></font><br>
-      <font color="#0F172A">
+    <td bgcolor="#163300" style="padding: 14px; border-radius: 10px; border: 2px solid #9FE870;">
+      <font color="#9FE870"><b>👥 TEAM &amp; ROLES</b></font><br>
+      <font color="#ECFCCB">
         All team members collaborated across the entire project and co-presented together, with each member taking the main lead on their respective area:<br>
-        • <b>Bashar:</b> DCF Valuation Model &amp; WACC Analysis<br>
-        • <b>Abdullah:</b> DCF Modeling Support &amp; Financial Statements<br>
-        • <b>Ziad:</b> Historical Financial Ratio Analysis<br>
-        • <b>Nancy:</b> Business Plan &amp; Operational Worksheets<br>
-        • <b>Abdelrahman:</b> 15-Slide Investor Pitch Deck
+        • <b style="color:#9FE870;">Bashar:</b> DCF Valuation Model &amp; WACC Analysis<br>
+        • <b style="color:#9FE870;">Abdullah:</b> DCF Modeling Support &amp; Financial Statements<br>
+        • <b style="color:#9FE870;">Ziad:</b> Historical Financial Ratio Analysis<br>
+        • <b style="color:#9FE870;">Nancy:</b> Business Plan &amp; Operational Worksheets<br>
+        • <b style="color:#9FE870;">Abdelrahman:</b> 15-Slide Investor Pitch Deck
       </font>
     </td>
   </tr>
